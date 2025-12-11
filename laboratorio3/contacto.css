@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header, nav, main, footer {
+    padding: 20px;
+}
+
+header {
+    background-color: #585858;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    background-color: #7c7b7b;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+a {
+    color: #503e8a;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="tel"],
+textarea,
+input[list] {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+    border: 1px solid #888;
+    border-radius: 3px;
+}
+
+textarea {
+    height: 60px;
+    resize: vertical;
+}
+
+
+legend {
+    padding: 0 5px;
+    font-weight: bold;
+}
+fieldset {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #bbb;
+    display: flex;
+    gap: 25px;        /* separación horizontal */
+    flex-wrap: wrap;  /* por si se achica la pantalla */
+    padding: 10px;
+    border: 1px solid #bbb;
+}
+
+fieldset .opcion {
+    display: flex;
+    flex-direction: column; /* input arriba, label abajo */
+    align-items: center;    /* centrados verticalmente */
+}
+
+
+button {
+    margin-top: 15px;
+    padding: 6px 12px;
+}
+
+table {
+    margin-top: 20px;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid #888;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+spam{
+    color:red;
+    font-size: small;
+}
